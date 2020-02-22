@@ -12,12 +12,12 @@ Welcome to the shower-power wiki!
     • Marmalade glas + white acrylic colour
 
 ## Configuration Rasberry Pi:
-    • Operating System Raspberry
-        ◦ Rasberian, flashen
-        ◦ Rasberry Setup: connected display via HDMI 
-        ◦ Connected to wifi - enter _hostname -I_ to return IP-adress
-* * To enable ssh-connections, go to Raspberry Pi, choose Menu > Preferences > Raspberry Pi. 
-* * in _Interface_, enable ssh connections
+* Operating System Raspberry
+** Rasberian, flashen
+** Rasberry Setup: connected display via HDMI 
+** Connected to wifi - enter _hostname -I_ to return IP-adress
+** To enable ssh-connections, go to Raspberry Pi, choose Menu > Preferences > Raspberry Pi. 
+** in _Interface_, enable ssh connections
 * ssh pi@192.168.1.25 , pw raspberry
 
 ## Setup Temperaturmesser: 
