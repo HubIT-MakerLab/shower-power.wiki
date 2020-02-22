@@ -35,3 +35,6 @@ Welcome to the shower-power wiki!
 * No Microcontroller needed anymore in order to control NeoPixels.Use adafruits library to implement NeoPixels in Raspberry. See: https://learn.adafruit.com/neopixels-on-raspberry-pi and https://github.com/adafruit/Adafruit_CircuitPython_NeoPixel and https://github.com/adafruit/Adafruit_NeoPixel
 
 http://www.piddlerintheroot.com/temp-sensor-ds18b20/ 
+
+# Problems
+* compatibility problems with raspberry 4 - tutorials and files meant for raspberry <3 
