@@ -37,4 +37,4 @@ Welcome to the shower-power wiki!
 http://www.piddlerintheroot.com/temp-sensor-ds18b20/ 
 
 # Problems
-* compatibility problems with raspberry 4 - tutorials and files meant for raspberry <3 
+* compatibility problems with raspberry 4 - tutorials and files meant for raspberry < 3
