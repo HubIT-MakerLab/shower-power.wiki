@@ -33,3 +33,5 @@ Welcome to the shower-power wiki!
 ## NeoPixel Ring 12
 * 20-30 LEDs don't need an external power source when connected to a raspberry
 * No Microcontroller needed anymore in order to control NeoPixels.Use adafruits library to implement NeoPixels in Raspberry. See: https://learn.adafruit.com/neopixels-on-raspberry-pi and https://github.com/adafruit/Adafruit_CircuitPython_NeoPixel and https://github.com/adafruit/Adafruit_NeoPixel
+
+http://www.piddlerintheroot.com/temp-sensor-ds18b20/ 
