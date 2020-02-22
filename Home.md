@@ -20,8 +20,11 @@ Welcome to the shower-power wiki!
 * in _Interface_, enable ssh connections
 * ssh pi@192.168.1.25 , pw raspberry
 
-## Setup Temperaturmesser: 
+## Setup Temperature sensor: 
 * red= plus, black=minus, yellow=data
 * Removed a little of the isolation & stabilized wire contacts with a little soldering tin
-* connected to steck-board
+* connected to steck-board and steck board connected to raspberry pins 
+
+## Code for temperature measurement (used from aquarium project)
+* via visual studio code, copied code to raspberry OS
 
