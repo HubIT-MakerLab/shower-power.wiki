@@ -4,15 +4,15 @@ Welcome to the shower-power wiki!
     • Rasberry Pi (4)
     • Elecrow 5 Inch HDMI Display
     • Adafruit NeoPixel
-    • Temperaturmesser
-    • Durchlaufmesser
-    • Widerstände 
+    • Digital Temperature sensor
+    • Liquid Water Flow Sensor 
+    • Resistance
     • Leiterplatte
     • Kabel
-    • Marmeladenglas + Acrylfarbe weiß 
+    • Marmalade glas + white acrylic colour
 
-Erste Schritte:
-    • Betriebssystem Rasberry
+Configuration Rasberry Pi:
+    • Operating System Raspberry
         ◦ Rasberian, flashen
         ◦ Rasberry Setup: Display via HDMI angeschlossen
         ◦ Wifi connection + hostname -I für IP rausfinden
