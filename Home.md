@@ -26,5 +26,7 @@ Welcome to the shower-power wiki!
 * connected to steck-board and steck board connected to raspberry pins 
 
 ## Code for temperature measurement (used from aquarium project)
+* written in python
+* temperature measured every second, output as .json 
 * via visual studio code, copied code to raspberry OS
 
