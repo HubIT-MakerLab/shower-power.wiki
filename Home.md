@@ -4,7 +4,7 @@ Welcome to the shower-power wiki!
     • Rasberry Pi (4)
     • Elecrow 5 Inch HDMI Display
     • Adafruit NeoPixel
-    • Digital Temperature sensor (-0.5 to +6.0V
+    • Digital Temperature sensor (-0.5 to +6.0V) https://www.az-delivery.com/products/2xds18b20wasserdicht#description 
     • Liquid Water Flow Sensor 
     • Resistance
     • Leiterplatte
