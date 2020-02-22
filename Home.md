@@ -11,7 +11,7 @@ Welcome to the shower-power wiki!
     • Kabel
     • Marmalade glas + white acrylic colour
 
-## Configuration Rasberry Pi:
+## Configuration Raspberry Pi:
 * Operating System Raspberry
 ** Rasberian, flashen
 ** Rasberry Setup: connected display via HDMI 
@@ -23,5 +23,5 @@ Welcome to the shower-power wiki!
 ## Setup Temperaturmesser: 
 * red= plus, black=minus, yellow=data
 * Removed a little of the isolation & stabilized wire contacts with a little soldering tin
-* connected to steck-board
+** connected to steck-board
 
