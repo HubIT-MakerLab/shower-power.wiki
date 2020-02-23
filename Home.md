@@ -14,25 +14,22 @@ Welcome to the shower-power wiki!
 ## Setup Temperature sensor: 
 * red= plus, black=minus, yellow=data
 * Removed a little of the isolation & stabilized wire contacts with a little soldering tin
-* connected to steck-board and steck board connected to raspberry pins 
+* Data connected to D2, plus to 3V and GRND
 
-## NeoPixel Ring 12
+## Setup NeoPixel Ring 12
 * max number of 20-30 LEDs don't need an external power source 
+* connected to D2, Grnd and 5V (possibly 3V could also be sufficient)
 
-http://www.piddlerintheroot.com/temp-sensor-ds18b20/ 
-
-# Setup IDE: 
+## Setup IDE: 
 * Either with Visual Studio code & package platformio or Arduino IDE
 * We used the Arduino IDE
 ** Choose arduino board via Tools > Board > Arduino nano w ATmega328
 
-# Adding Neopixel Ring  
+## Adding Neopixel Ring  
 * Add Package "Adafruit_NeoPixel" Sketch menu, > Include Library > Manage Libraries or download and add from https://github.com/adafruit/Adafruit_NeoPixel
-
-# Testing
-* https://www.arduino.cc/en/tutorial/blink 
+* package includes some tests scripts
  
-#Breadboard setup
+# Arduino nano pinout diagram
 * https://components101.com/microcontrollers/arduino-nano 
 
 pins definieren für LEDs (welche pin verbunden am arduino)   #define LED_Green A1 
