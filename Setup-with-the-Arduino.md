@@ -1,15 +1,14 @@
-#Setup: 
+# Setup IDE: 
 * Either with Visual Studio code & package platformio or Arduino IDE
-* We used the Arduino IDE to connect to Arduino
-** Tools > Board > Arduino nano w ATmega328
+* We used the Arduino IDE
+** Choose arduino board via Tools > Board > Arduino nano w ATmega328
 
+# Adding Neopixel Ring  
+* Add Package "Adafruit_NeoPixel" Sketch menu, > Include Library > Manage Libraries or download and add from https://github.com/adafruit/Adafruit_NeoPixel
 
-#Testing
+# Testing
 * https://www.arduino.cc/en/tutorial/blink 
-
-#Arduino and Neopixel 
-* Install Package "Adafruit_NeoPixel" Sketch menu, > Include Library > Manage Libraries
-
+ 
 #Breadboard setup
 * https://components101.com/microcontrollers/arduino-nano 
 
